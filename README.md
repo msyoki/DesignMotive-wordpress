@@ -1,5 +1,3 @@
-Here's the rewritten README in clean GitHub format:
-
 ```markdown
 # 🎨 Design Motives Website
 
